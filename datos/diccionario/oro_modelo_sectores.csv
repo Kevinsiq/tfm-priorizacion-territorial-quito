@@ -1,0 +1,7 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector,Oro
+CP1..CP3,decimal,,Puntajes de los componentes principales (base de K-means y Ward),Notebook 07
+F1..F3,decimal,,Puntajes de los factores rotados,Notebook 07
+indice,decimal,0 a 100,Índice de prioridad territorial,Notebook 07
+nivel_kmeans,texto,"Alta, Media, Baja",Nivel de prioridad (solución principal),Notebook 07
+nivel_ward,texto,"Alta, Media, Baja",Nivel de prioridad con Ward (contraste),Notebook 07
