@@ -1,0 +1,17 @@
+﻿indicador,factor,carga_rotada,peso
+densidad_pob,F3,0.8741,0.0944
+escolaridad,F2,0.8408,0.0873
+hacinamiento,F2,0.8254,0.0842
+dist_via_principal_m,F1,0.8203,0.0831
+dist_educacion_m,F1,0.7954,0.0782
+densidad_vial,F3,0.7732,0.0739
+dist_transporte_m,F1,0.7445,0.0685
+dist_salud_m,F1,0.7041,0.0612
+materiales_deficit,F2,0.6959,0.0598
+analfabetismo,F2,0.6957,0.0598
+sin_recoleccion,F1,0.6941,0.0595
+sin_alcantarillado,F1,0.6774,0.0567
+sin_agua_red,F1,0.6756,0.0564
+dependencia,F2,0.4729,0.0276
+pendiente_media,F2,0.4708,0.0274
+densidad_equipamientos,F3,-0.4229,0.0221

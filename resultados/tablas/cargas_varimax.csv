@@ -1,0 +1,17 @@
+﻿,F1,F2,F3
+analfabetismo,0.4292,0.6957,0.1789
+escolaridad,0.2696,0.8408,-0.0102
+dependencia,0.2062,0.4729,0.0019
+hacinamiento,-0.0511,0.8254,0.047
+sin_agua_red,0.6756,0.2504,0.2343
+sin_alcantarillado,0.6774,0.3292,0.3581
+sin_recoleccion,0.6941,0.2799,0.1867
+materiales_deficit,0.436,0.6959,0.2844
+densidad_pob,0.1361,0.1104,0.8741
+dist_salud_m,0.7041,0.2446,0.2602
+dist_educacion_m,0.7954,0.1678,0.1662
+dist_transporte_m,0.7445,0.1771,0.0928
+densidad_equipamientos,0.2644,0.1051,-0.4229
+densidad_vial,0.3991,0.0833,0.7732
+dist_via_principal_m,0.8203,0.1243,0.0567
+pendiente_media,0.3136,0.4708,0.1354
