@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Si usa este repositorio, cítelo de la siguiente forma."
+title: "Modelo territorial para priorizar inversiones públicas mediante integración de información geoespacial y socioeconómica en Quito"
+type: software
+version: "1.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/Kevinsiq/tfm-priorizacion-territorial-quito"
+abstract: >-
+  Trabajo de Fin de Máster de la Maestría en Ciencia de Datos y Máquinas de
+  Aprendizaje con mención en Inteligencia Artificial (UIDE). Integra 16
+  indicadores del Censo 2022 y de capas geoespaciales en los 7 179 sectores
+  censales del cantón Quito, obtiene sus pesos con análisis de componentes
+  principales y establece tres niveles de prioridad con K-means.
+keywords:
+  - priorización territorial
+  - inversión pública
+  - análisis de componentes principales
+  - K-means
+  - sectores censales
+  - Quito
+authors:
+  - given-names: Esteban Javier
+    family-names: Guachamín Sánchez
+    affiliation: Universidad Internacional del Ecuador
+  - given-names: Kevin Santiago
+    family-names: Iza Quillupangui
+    affiliation: Universidad Internacional del Ecuador
+  - given-names: Brayan Alexis
+    family-names: Morales Chulde
+    affiliation: Universidad Internacional del Ecuador
+contact:
+  - given-names: Kevin Santiago
+    family-names: Iza Quillupangui
+    email: keviniq.97@gmail.com

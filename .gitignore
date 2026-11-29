@@ -1,0 +1,23 @@
+# Capa bronce: datos crudos, se descargan con notebooks/00_bronce_descarga.ipynb
+datos/bronce/*
+!datos/bronce/.gitkeep
+
+# Respuestas originales del cuestionario AHP: contienen datos personales y no se publican
+datos/privado/
+
+# Archivos de mas de 100 MB no se suben (limite de GitHub); se regeneran con los notebooks
+*.zip
+*.pbf
+*.sav
+*.gdb/
+
+# Entorno y temporales
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+.env
+
+# Manifiesto del repositorio de trabajo (la informacion esta en datos/catalogo_datos.csv)
+datos/plata/manifest.csv
