@@ -1,0 +1,14 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector,Plata
+area_km2,decimal,km²,Superficie,Plata
+"n_pob, n_hog, n_viv_ocp",entero,,"Personas, hogares y viviendas ocupadas",Censo 2022
+analfabetismo,decimal,% (0-100),"Tasa de analfabetismo, 15 años y más",Notebook 03
+escolaridad,decimal,años,"Escolaridad promedio, 24 años y más",Notebook 03
+dependencia,decimal,por 100,Dependencia demográfica,Notebook 03
+hacinamiento,decimal,% (0-100),Hogares con hacinamiento,Notebook 03
+sin_agua_red,decimal,% (0-100),Viviendas sin agua por red pública,Notebook 03
+sin_alcantarillado,decimal,% (0-100),Viviendas sin alcantarillado,Notebook 03
+sin_recoleccion,decimal,% (0-100),Viviendas sin recolección municipal,Notebook 03
+materiales_deficit,decimal,% (0-100),Viviendas con déficit habitacional,Notebook 03
+densidad_pob,decimal,hab/km²,Densidad de población,Notebook 03
+nbi_pob,decimal,% (0-100),"Población con NBI (referencia externa, no entra al modelo)",Notebook 03

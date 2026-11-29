@@ -1,0 +1,10 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector,Plata
+origen,texto,,ponderado_viviendas o punto_interior,Notebook 04
+dist_salud_m,decimal,m,Distancia al establecimiento de salud más cercano,OSM
+dist_educacion_m,decimal,m,Distancia al establecimiento educativo más cercano,OSM
+dist_transporte_m,decimal,m,Distancia a la parada de transporte más cercana,"OSM, Metro, BRT"
+densidad_equipamientos,decimal,% del área,Suelo de equipamiento del PUGS 2024,Geoportal
+densidad_vial,decimal,km/km²,Vías existentes en el sector ampliado 20 m,Geoportal
+dist_via_principal_m,decimal,m,Distancia a vía principal,Geoportal
+pendiente_media,decimal,grados,Pendiente media,Copernicus GLO-30
