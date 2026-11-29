@@ -55,7 +55,7 @@ Las capas de plata y oro que contienen datos de OpenStreetMap (servicios de salu
 |---|---|---|
 | Microdatos del censo | Bajo: el INEC los publica anonimizados | Solo se publican agregados por sector, nunca registros individuales |
 | Sectores con pocos casos | Valores inestables o identificables | Un indicador se calcula solo si su universo tiene al menos 5 casos |
-| Respuestas del cuestionario AHP | Contienen nombre, institución y cargo | Las respuestas originales **no se suben** (carpeta `datos/privado/`, excluida en `.gitignore`). Se publican solo los pesos de cada experto con un código (E1 a E8). |
+| Respuestas del cuestionario AHP | Contienen nombre, institución y cargo | Las respuestas originales **no se suben** (carpeta `datos/privado/`, excluida en `.gitignore`). Se publican solo los pesos de cada experto con un código (E1 a E9). |
 
 Los participantes del cuestionario aceptaron un consentimiento que autoriza el uso agregado de sus respuestas con fines académicos.
 
@@ -117,7 +117,7 @@ Basada en la propuesta de fichas de datos de Gebru et al. (2021).
 
 ### Cuestionario AHP
 - **Motivo de uso:** contraste de los pesos del modelo con el juicio de expertos.
-- **Composición:** 8 participantes; 3 con juicios consistentes (razón de consistencia menor que 0,10).
+- **Composición:** 9 participantes; 3 con juicios consistentes (razón de consistencia menor que 0,10).
 - **Sesgos conocidos:** panel pequeño y por conveniencia.
 
 ## 11. Uso responsable de los resultados
