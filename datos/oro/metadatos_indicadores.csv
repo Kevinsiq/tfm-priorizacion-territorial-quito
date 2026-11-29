@@ -1,0 +1,17 @@
+﻿indicador,dimension,etiqueta,orientacion
+analfabetismo,D1,Tasa de analfabetismo (%),1
+escolaridad,D1,Escolaridad promedio (años),-1
+dependencia,D1,Tasa de dependencia demográfica,1
+hacinamiento,D1,Hacinamiento en los hogares (%),1
+sin_agua_red,D2,Viviendas sin agua por red pública (%),1
+sin_alcantarillado,D2,Viviendas sin alcantarillado público (%),1
+sin_recoleccion,D2,Viviendas sin recolección de basura (%),1
+materiales_deficit,D2,Viviendas con materiales deficitarios (%),1
+densidad_pob,D4,Densidad de población (hab/km²),-1
+dist_salud_m,D3,Distancia a establecimientos de salud (m),1
+dist_educacion_m,D3,Distancia a establecimientos educativos (m),1
+dist_transporte_m,D3,Distancia a paradas de transporte público (m),1
+densidad_equipamientos,D3,Densidad de equipamientos (% del área),-1
+densidad_vial,D4,Densidad vial (km/km²),-1
+dist_via_principal_m,D4,Distancia a vía principal (m),1
+pendiente_media,D4,Pendiente media del sector (grados),1
