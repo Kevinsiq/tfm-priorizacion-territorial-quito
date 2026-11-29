@@ -1,0 +1,17 @@
+﻿dimension,indicador,media,desv_est,min,p25,mediana,p75,max,asimetria,mediana_urbano,mediana_rural,mann_whitney_p
+D1,Tasa de analfabetismo (%),1.796,2.253,0.0,0.347,1.071,2.455,29.032,2.881,0.873,1.639,0.0
+D1,Escolaridad promedio (años),12.874,2.297,4.365,11.32,12.657,14.386,19.609,0.103,12.873,12.143,0.0
+D1,Tasa de dependencia demográfica,45.926,8.505,7.368,40.605,45.339,50.276,141.379,1.179,45.031,46.057,0.0
+D1,Hacinamiento en los hogares (%),3.601,3.369,0.0,0.971,2.804,5.405,27.273,1.439,2.549,3.333,0.0
+D2,Viviendas sin agua por red pública (%),5.528,18.781,0.0,0.0,0.0,1.02,100.0,4.003,0.0,0.8,0.0
+D2,Viviendas sin alcantarillado público (%),7.692,19.686,0.0,0.0,0.813,2.899,100.0,3.341,0.0,4.425,0.0
+D2,Viviendas sin recolección de basura (%),2.387,8.523,0.0,0.0,0.0,0.98,96.0,5.983,0.0,0.602,0.0
+D2,Viviendas con materiales deficitarios (%),14.628,13.407,0.0,5.0,11.224,20.147,97.436,1.794,8.955,17.308,0.0
+D4,Densidad de población (hab/km²),11540.872,10051.686,0.557,3873.22,9433.047,16493.164,77695.401,1.513,12925.386,2899.313,0.0
+D3,Distancia a establecimientos de salud (m),922.999,1376.46,5.82,227.926,471.819,978.098,18860.53,4.074,333.069,1092.496,0.0
+D3,Distancia a establecimientos educativos (m),505.709,627.942,4.147,191.406,330.831,596.389,13137.961,6.273,273.846,552.325,0.0
+D3,Distancia a paradas de transporte público (m),566.927,1443.401,6.277,158.079,276.142,478.488,21740.687,7.899,231.57,439.736,0.0
+D3,Densidad de equipamientos (% del área),5.241,13.079,0.0,0.0,0.0,2.143,100.0,3.423,0.0,0.0,0.0
+D4,Densidad vial (km/km²),21.788,11.371,0.0,14.205,23.091,29.763,58.131,-0.229,26.863,12.339,0.0
+D4,Distancia a vía principal (m),240.436,534.78,0.122,65.408,118.732,222.535,9995.488,8.958,98.933,173.232,0.0
+D4,Pendiente media del sector (grados),7.829,5.749,0.773,3.385,5.986,10.77,34.711,1.248,5.947,6.028,0.983
