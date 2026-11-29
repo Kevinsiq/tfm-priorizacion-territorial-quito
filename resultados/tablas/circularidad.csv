@@ -1,0 +1,4 @@
+﻿variante,indicadores,componentes,rho,ic_inf,ic_sup
+Modelo completo,16,3,0.76,0.747,0.771
+Sin componentes comunes con el NBI,12,3,0.645,0.63,0.66
+"Sin comunes, escolaridad ni dependencia",10,2,0.502,0.482,0.521
