@@ -59,11 +59,11 @@ El detalle de las fuentes está en `GOBERNANZA_DATOS.md` y en `datos/catalogo_da
 | ρ de Spearman del índice con el NBI | ≥ 0,50 | 0,760 (IC 95 %: 0,747 a 0,771) |
 | Silueta media de los niveles | ≥ 0,25 | 0,383 |
 | ρ con el NBI sin los indicadores comunes (10 indicadores) | Informativo | 0,502 |
-| Estabilidad de K-means: ARI medio en 100 remuestreos bootstrap | Informativo | 0,950 |
-| Estabilidad por nivel: Jaccard medio | > 0,75 | Alta 0,945; Media 0,950; Baja 0,982 |
-| Coincidencia con Ward (ARI) | Informativo | 0,506 |
+| Estabilidad de K-means: ARI medio en 100 remuestreos bootstrap | Informativo | 0,949 |
+| Estabilidad por nivel: Jaccard medio | > 0,75 | Alta 0,945; Media 0,949; Baja 0,981 |
+| Coincidencia con Ward (ARI) | Informativo | 0,524 |
 | Correlación con el índice ponderado por expertos (AHP) | Informativo | 0,979 |
-| Sectores en el mismo nivel con los pesos AHP | Informativo | 95,0 % |
+| Sectores en el mismo nivel con los pesos AHP | Informativo | 94,9 % |
 | I de Moran del índice | Informativo | 0,875 (p = 0,001) |
 
 Decisión: se rechaza H0 porque se cumplen los dos umbrales.
@@ -72,8 +72,8 @@ Decisión: se rechaza H0 porque se cumplen los dos umbrales.
 
 | Estrato | Sectores | ρ con el NBI | Prioridad alta | Prioridad media |
 |---|---|---|---|---|
-| Urbano | 4 754 | 0,694 | 32 sectores (7 340 personas) | 1 062 sectores (396 190 personas) |
-| Rural | 2 421 | 0,842 | 282 sectores (54 524 personas) | 1 048 sectores (363 977 personas) |
+| Urbano | 4 754 | 0,695 | 32 sectores (7 340 personas) | 1 062 sectores (396 190 personas) |
+| Rural | 2 421 | 0,841 | 281 sectores (54 348 personas) | 1 049 sectores (364 153 personas) |
 
 El índice es consistente con el NBI dentro de cada estrato, no solo entre lo urbano y lo rural. La prioridad alta es sobre todo rural porque allí se concentran el aislamiento y la falta de servicios básicos; la prioridad media se reparte casi por igual en población urbana y rural.
 
