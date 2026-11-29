@@ -1,0 +1,14 @@
+﻿cifra,valor_tfm,valor_repositorio,tolerancia,coincide
+Sectores de la capa cartográfica,7179.0,7179.0,0.0,True
+Unión censo y cartografía (%),99.63,99.63,0.005,True
+KMO,0.906,0.906,0.0015,True
+Varianza de 3 componentes (%),61.3,61.2898,0.05,True
+"Silueta K-means, k = 3",0.383,0.3831,0.0015,True
+Sectores de prioridad alta,313.0,313.0,0.0,True
+Sectores de prioridad media,2111.0,2111.0,0.0,True
+ρ índice vs NBI,0.76,0.76,0.0015,True
+ρ sin indicadores comunes (10),0.502,0.502,0.0015,True
+ARI medio K-means (bootstrap),0.95,0.949,0.0015,True
+I de Moran del índice,0.875,0.8752,0.0015,True
+ρ AHP vs PCA,0.979,0.979,0.0015,True
+% de sectores en el mismo nivel (AHP),95.0,94.899,0.3,True

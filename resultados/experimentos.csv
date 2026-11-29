@@ -1,0 +1,43 @@
+﻿experimento,variante,metrica,valor
+Número de grupos (K-means),k = 2,silueta_kmeans,0.6612
+Número de grupos (K-means),k = 2,calinski_harabasz,5897.7276
+Número de grupos (K-means),k = 2,davies_bouldin,0.6771
+Número de grupos (K-means),k = 3,silueta_kmeans,0.3831
+Número de grupos (K-means),k = 3,calinski_harabasz,5660.6482
+Número de grupos (K-means),k = 3,davies_bouldin,0.9411
+Número de grupos (K-means),k = 4,silueta_kmeans,0.3234
+Número de grupos (K-means),k = 4,calinski_harabasz,5401.9262
+Número de grupos (K-means),k = 4,davies_bouldin,0.9531
+Número de grupos (K-means),k = 5,silueta_kmeans,0.3258
+Número de grupos (K-means),k = 5,calinski_harabasz,5691.8536
+Número de grupos (K-means),k = 5,davies_bouldin,0.8848
+Número de grupos (K-means),k = 6,silueta_kmeans,0.3186
+Número de grupos (K-means),k = 6,calinski_harabasz,5469.7914
+Número de grupos (K-means),k = 6,davies_bouldin,0.8879
+Número de grupos (K-means),k = 7,silueta_kmeans,0.3115
+Número de grupos (K-means),k = 7,calinski_harabasz,5314.438
+Número de grupos (K-means),k = 7,davies_bouldin,0.9154
+Número de grupos (K-means),k = 8,silueta_kmeans,0.3037
+Número de grupos (K-means),k = 8,calinski_harabasz,5131.6259
+Número de grupos (K-means),k = 8,davies_bouldin,0.9197
+Robustez del índice,Modelo completo,rho_con_modelo,1.0
+Robustez del índice,Modelo completo,rho_con_nbi,0.76
+Robustez del índice,Solo primer componente,rho_con_modelo,0.988
+Robustez del índice,Solo primer componente,rho_con_nbi,0.753
+Robustez del índice,Sin D1,rho_con_modelo,0.862
+Robustez del índice,Sin D1,rho_con_nbi,0.525
+Robustez del índice,Sin D2,rho_con_modelo,0.993
+Robustez del índice,Sin D2,rho_con_nbi,0.737
+Robustez del índice,Sin D3,rho_con_modelo,0.983
+Robustez del índice,Sin D3,rho_con_nbi,0.77
+Robustez del índice,Sin D4,rho_con_modelo,0.905
+Robustez del índice,Sin D4,rho_con_nbi,0.82
+Circularidad con el NBI,Modelo completo,rho_con_nbi,0.76
+Circularidad con el NBI,Sin componentes comunes con el NBI,rho_con_nbi,0.645
+Circularidad con el NBI,"Sin comunes, escolaridad ni dependencia",rho_con_nbi,0.502
+Estabilidad,"K-means (bootstrap, n=100)",ari_media,0.949
+Estabilidad,"Ward (submuestra 80 %, n=20)",ari_media,0.372
+Ponderación por expertos (AHP),3 expertos consistentes,rho AHP vs PCA,0.979
+Ponderación por expertos (AHP),3 expertos consistentes,rho AHP vs NBI,0.797
+Ponderación por expertos (AHP),3 expertos consistentes,rho PCA vs NBI,0.76
+Ponderación por expertos (AHP),3 expertos consistentes,% sectores en el mismo nivel,94.899
