@@ -1,0 +1,6 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector de 12 dígitos,I01+I02+I03+I04+I05
+P03,entero,años,Edad,P03
+ANALF,entero,"1 = analfabeta, 2 = no",Condición de alfabetismo (15 años y más),ANALF
+ESCOLA,entero,años,Años de escolaridad,ESCOLA
+NBI,entero,"1 = pobre, 2 = no pobre",Pobreza por NBI,NBI

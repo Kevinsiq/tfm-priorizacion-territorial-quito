@@ -1,0 +1,5 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+manzana,texto,,Código de manzana,Marco 2021: man
+sector,texto,,Primeros 12 dígitos del código de manzana,Calculado
+tot_viv,entero,viviendas,Viviendas de la manzana,Marco 2021: tot_viv
+"x, y",decimal,m (EPSG:32717),Punto interior de la manzana,Calculado

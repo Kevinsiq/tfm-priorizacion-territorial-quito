@@ -1,0 +1,7 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector de 12 dígitos,I01..I05
+V0201,entero,1 = ocupada con personas presentes,Condición de ocupación,V0201
+V10,entero,1 = red pública,Procedencia del agua,V10
+V11,entero,1 = alcantarillado,Servicio higiénico,V11
+V14,entero,1 y 2 = servicio municipal,Eliminación de la basura,V14
+DEF_HAB,entero,1 a 3,Déficit habitacional,DEF_HAB

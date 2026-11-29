@@ -1,0 +1,3 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector de 12 dígitos,I01..I05
+HAC,entero,"1 = con hacinamiento, 2 = sin",Hacinamiento del hogar,HAC

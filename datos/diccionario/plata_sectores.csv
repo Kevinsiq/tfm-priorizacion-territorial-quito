@@ -1,0 +1,8 @@
+campo,tipo,unidad_o_valores,descripcion,origen
+sector,texto,,Código de sector de 12 dígitos,CapaSectores: sec_anm
+parroquia,texto,,Código de parroquia INEC,CapaSectores
+nom_par,texto,,Nombre de la parroquia INEC,CapaSectores
+pob_t,entero,personas,Población según la capa,CapaSectores
+area_km2,decimal,km²,Superficie del sector,Calculado en EPSG:32717
+urbano,lógico,,Verdadero si la parroquia INEC es 50 (cabecera cantonal),Calculado
+geometry,polígono,EPSG:32717,Límite del sector,CapaSectores
