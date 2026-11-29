@@ -24,10 +24,10 @@ Trabajo de Fin de Máster · Maestría en Ciencia de Datos y Máquinas de Aprend
 | Varianza explicada por 3 componentes | 61,3 % |
 | Correlación del índice con el NBI (ρ de Spearman) | 0,760 |
 | Silueta de los tres niveles | 0,383 |
-| Estabilidad de los niveles (ARI bootstrap) | 0,950 |
+| Estabilidad de los niveles (ARI bootstrap) | 0,949 |
 | Coincidencia con el índice ponderado por expertos (AHP) | ρ = 0,979 |
-| Sectores en prioridad alta | 314 (61 864 personas) |
-| Sectores en prioridad media | 2 110 (760 167 personas) |
+| Sectores en prioridad alta | 313 (61 688 personas) |
+| Sectores en prioridad media | 2 111 (760 343 personas) |
 
 La hipótesis del trabajo se acepta: el índice se asocia con el NBI con ρ ≥ 0,50 y los niveles están diferenciados (silueta ≥ 0,25).
 
@@ -104,10 +104,11 @@ Cada notebook termina con una celda de controles de calidad que se detiene si un
 | Recurso | Valor |
 |---|---|
 | Python | 3.11 |
-| Memoria recomendada | 16 GB |
+| Memoria | 8 GB o más |
 | Espacio en disco | unos 12 GB (la capa bronce ocupa la mayor parte) |
 | Descarga inicial | unos 4,5 GB |
-| Tiempo de la corrida completa | se registra en la verificación final |
+| Fecha de la corrida de referencia | 29 de noviembre de 2026 |
+| Tiempo de la corrida completa | unos 25 minutos en un MacBook Pro M1 de 8 GB; la mayor parte es la descarga del notebook 00 |
 
 ## Datos y licencias
 
