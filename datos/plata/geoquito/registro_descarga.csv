@@ -1,0 +1,8 @@
+servicio,subcapa,nombre,registros,archivo,descargado_utc
+ap030_via,0,"Vialidad, PUGS",64173,ap030_via__0_vialidad_pugs.gpkg,2026-11-29T21:34:57+00:00
+equipamientos_pugs2024,0,equipamientos_pugs2024,2359,equipamientos_pugs2024__0_equipamientos_pugs2024.gpkg,2026-11-29T21:35:03+00:00
+bocas_metro_2025,0,Bocas Metro,57,bocas_metro_2025__0_bocas_metro.gpkg,2026-11-29T21:35:05+00:00
+estacion_metro,0,estacion_metro_tmp,15,estacion_metro__0_estacion_metro_tmp.gpkg,2026-11-29T21:35:07+00:00
+datos_paep,6,PARADAS_BRT,162,datos_paep__6_paradas_brt.gpkg,2026-11-29T21:35:09+00:00
+vias_prefectura,0,Eje principal,177,vias_prefectura__0_eje_principal.gpkg,2026-11-29T21:35:13+00:00
+parroquias_dmq,0,PARROQUIAS_REF,65,parroquias_dmq__0_parroquias_ref.gpkg,2026-11-29T21:35:15+00:00
