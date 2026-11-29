@@ -1,6 +1,6 @@
 # Capa bronce: datos crudos, se descargan con notebooks/00_bronce_descarga.ipynb
 datos/bronce/*
-!datos/bronce/.gitkeep
+!datos/bronce/README.md
 
 # Respuestas originales del cuestionario AHP: contienen datos personales y no se publican
 datos/privado/

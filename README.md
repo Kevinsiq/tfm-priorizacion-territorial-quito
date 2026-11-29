@@ -41,10 +41,11 @@ La hipótesis del trabajo se acepta: el índice se asocia con el NBI con ρ ≥ 
 ├── CITATION.cff              cómo citar este repositorio
 ├── LICENSE                   licencia MIT del código
 ├── requirements.txt          dependencias con versiones fijas (Python 3.11)
+├── ejecutar.sh               ejecuta los notebooks en orden: ./ejecutar.sh 00 01 02
 ├── .devcontainer/            entorno listo para GitHub Codespaces
 ├── datos/
 │   ├── catalogo_datos.csv    inventario de fuentes (URL, licencia, fecha, SHA-256)
-│   ├── bronce/               datos crudos tal como se descargan (no se suben)
+│   ├── bronce/               datos crudos tal como se descargan (no se suben; ver su README)
 │   ├── plata/                datos limpios y estandarizados
 │   ├── oro/                  indicadores, base territorial y resultados
 │   └── diccionario/          descripción de cada tabla de plata y oro
@@ -89,7 +90,13 @@ uv venv --python 3.11 .venv && source .venv/bin/activate
 uv pip install -r requirements.txt
 ```
 
-Para ejecutar un notebook completo y guardar sus resultados dentro del mismo archivo:
+Para ejecutar todos los notebooks en orden y guardar sus resultados dentro de cada archivo:
+
+```bash
+./ejecutar.sh 00 01 02 03 04 05 06 07 08 09 10 11
+```
+
+O uno por uno:
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/00_bronce_descarga.ipynb
