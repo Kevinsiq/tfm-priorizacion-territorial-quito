@@ -13,23 +13,23 @@ Trabajo de Fin de Máster · Maestría en Ciencia de Datos y Máquinas de Aprend
 
 **Problema.** Para planificar la inversión pública hay que saber dónde se concentran las necesidades de la población. En Quito esa información está repartida entre el censo y varias capas geoespaciales, y las priorizaciones disponibles trabajan por parroquia, una escala que oculta las diferencias internas.
 
-**Solución.** Un modelo que integra 16 indicadores socioeconómicos y territoriales en los 7 179 sectores censales del cantón, obtiene sus pesos de los propios datos con análisis de componentes principales (PCA) y agrupa los sectores en tres niveles de prioridad con K-means.
+**Solución.** Un modelo que integra 16 indicadores socioeconómicos y territoriales en los 7,179 sectores censales del cantón, obtiene sus pesos de los propios datos con análisis de componentes principales (PCA) y agrupa los sectores en tres niveles de prioridad con K-means.
 
 **Resultados principales.**
 
 | Resultado | Valor |
 |---|---|
-| Sectores analizados | 7 175 de 7 179 (99,9 %) |
-| Registros del censo procesados | 4 648 783 (personas, hogares y viviendas) |
-| Varianza explicada por 3 componentes | 61,3 % |
-| Correlación del índice con el NBI (ρ de Spearman) | 0,760 |
-| Silueta de los tres niveles | 0,383 |
-| Estabilidad de los niveles (ARI bootstrap) | 0,949 |
-| Coincidencia con el índice ponderado por expertos (AHP) | ρ = 0,979 |
-| Sectores en prioridad alta | 313 (61 688 personas) |
-| Sectores en prioridad media | 2 111 (760 343 personas) |
+| Sectores analizados | 7,175 de 7,179 (99.9%) |
+| Registros del censo procesados | 4,648,783 (personas, hogares y viviendas) |
+| Varianza explicada por 3 componentes | 61.3% |
+| Correlación del índice con el NBI (ρ de Spearman) | .760 |
+| Silueta de los tres niveles | .383 |
+| Estabilidad de los niveles (ARI bootstrap) | .949 |
+| Coincidencia con el índice ponderado por expertos (AHP) | ρ = .979 |
+| Sectores en prioridad alta | 313 (61,688 personas) |
+| Sectores en prioridad media | 2,111 (760,343 personas) |
 
-La hipótesis del trabajo se acepta: el índice se asocia con el NBI con ρ ≥ 0,50 y los niveles están diferenciados (silueta ≥ 0,25).
+La hipótesis del trabajo se acepta: el índice se asocia con el NBI con ρ ≥ .50 y los niveles están diferenciados (silueta ≥ .25).
 
 ## Estructura del repositorio
 
@@ -113,7 +113,7 @@ Cada notebook termina con una celda de controles de calidad que se detiene si un
 | Python | 3.11 |
 | Memoria | 8 GB o más |
 | Espacio en disco | unos 12 GB (la capa bronce ocupa la mayor parte) |
-| Descarga inicial | unos 4,5 GB |
+| Descarga inicial | unos 4.5 GB |
 | Fecha de la corrida de referencia | 29 de noviembre de 2026 |
 | Tiempo de la corrida completa | unos 25 minutos en un MacBook Pro M1 de 8 GB; la mayor parte es la descarga del notebook 00 |
 
