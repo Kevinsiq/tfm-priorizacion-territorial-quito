@@ -65,14 +65,14 @@ Cada notebook termina con una celda de controles que detiene la ejecución si al
 
 | Control | Criterio | Capa |
 |---|---|---|
-| Registros del cantón | Personas = 2 679 722; hogares = 874 131; viviendas = 1 094 930 | Plata |
-| Sectores en la capa cartográfica | 7 179, sin códigos duplicados | Plata |
-| Unión censo y cartografía | ≥ 95 % de los sectores del censo | Plata |
+| Registros del cantón | Personas = 2,679,722; hogares = 874,131; viviendas = 1,094,930 | Plata |
+| Sectores en la capa cartográfica | 7,179, sin códigos duplicados | Plata |
+| Unión censo y cartografía | ≥ 95% de los sectores del censo | Plata |
 | Sistema de coordenadas | EPSG:32717 en todas las capas | Plata |
 | Universo mínimo por indicador | ≥ 5 casos en el sector | Oro |
-| Cobertura de cada indicador | ≥ 95 % de los sectores | Oro |
+| Cobertura de cada indicador | ≥ 95% de los sectores | Oro |
 | Rangos válidos | Porcentajes entre 0 y 100; distancias y densidades ≥ 0 | Oro |
-| Sectores completos para el modelo | 7 175 | Oro |
+| Sectores completos para el modelo | 7,175 | Oro |
 
 Las exclusiones quedan registradas: 27 sectores del censo sin polígono en la capa anonimizada (323 personas) y 4 sectores sin los 16 indicadores (18 personas).
 
@@ -94,7 +94,7 @@ Basada en la propuesta de fichas de datos de Gebru et al. (2021).
 
 ### Censo de Población y Vivienda 2022 (INEC)
 - **Motivo de uso:** única fuente con cobertura completa de las condiciones de la población por sector.
-- **Composición:** bases de personas, hogares y viviendas a nivel de sector; en Quito, 2 679 722 personas, 874 131 hogares y 1 094 930 viviendas.
+- **Composición:** bases de personas, hogares y viviendas a nivel de sector; en Quito, 2,679,722 personas, 874,131 hogares y 1,094,930 viviendas.
 - **Recolección:** operativo censal de octubre a diciembre de 2022.
 - **Sesgos conocidos:** omisión censal no corregida a nivel de sector; la anonimización de la cartografía deja 27 sectores sin polígono.
 - **Uso permitido:** estadístico y académico, citando la fuente.
@@ -117,7 +117,7 @@ Basada en la propuesta de fichas de datos de Gebru et al. (2021).
 
 ### Cuestionario AHP
 - **Motivo de uso:** contraste de los pesos del modelo con el juicio de expertos.
-- **Composición:** 9 participantes; 3 con juicios consistentes (razón de consistencia menor que 0,10).
+- **Composición:** 9 participantes; 3 con juicios consistentes (razón de consistencia menor que 0.10).
 - **Sesgos conocidos:** panel pequeño y por conveniencia.
 
 ## 11. Uso responsable de los resultados
