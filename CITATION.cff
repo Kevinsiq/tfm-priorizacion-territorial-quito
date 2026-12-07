@@ -9,7 +9,7 @@ repository-code: "https://github.com/Kevinsiq/tfm-priorizacion-territorial-quito
 abstract: >-
   Trabajo de Fin de Máster de la Maestría en Ciencia de Datos y Máquinas de
   Aprendizaje con mención en Inteligencia Artificial (UIDE). Integra 16
-  indicadores del Censo 2022 y de capas geoespaciales en los 7 179 sectores
+  indicadores del Censo 2022 y de capas geoespaciales en los 7,179 sectores
   censales del cantón Quito, obtiene sus pesos con análisis de componentes
   principales y establece tres niveles de prioridad con K-means.
 keywords:
