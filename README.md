@@ -133,6 +133,14 @@ scripts y pruebas sucesivas. Este repositorio es la versión ordenada para la en
 notebooks secuenciales, con la documentación y los controles de calidad. Las decisiones tomadas durante el
 desarrollo están en `DECISIONES.md`.
 
+## Uso de inteligencia artificial
+
+En el desarrollo de este trabajo se utilizó Claude (Anthropic), un modelo de inteligencia artificial generativa,
+como herramienta de apoyo para escribir y depurar el código de los notebooks, preparar borradores iniciales de la
+documentación y revisar el formato y la coherencia de las cifras. Las decisiones metodológicas, la interpretación de
+los resultados y las conclusiones son responsabilidad de los autores. Todas las cifras se obtienen al ejecutar los
+notebooks de este repositorio con las fuentes públicas indicadas. La declaración completa está en el documento del TFM.
+
 ## Cómo citar
 
 Ver `CITATION.cff` o usar el botón **Cite this repository** de GitHub.
